@@ -1,0 +1,7 @@
+pandas
+numpy
+Faker
+scikit-learn
+jupyter
+matplotlib
+seaborn
